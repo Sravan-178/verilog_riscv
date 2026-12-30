@@ -20,3 +20,8 @@ work/
 transcript
 vsim.wlf
 *.vcd
+*.bak
+*_description.txt
+
+# PDF
+#*.pdf
