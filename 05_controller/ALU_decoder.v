@@ -10,15 +10,15 @@ assign signal = {ALUOp,funct3,Op_5,funct7_5} ;
 
 always @(*) begin
 casez(signal)
-7'b00_???_?? : ALUControl = 3'b000;
-7'b01_???_?? : ALUControl = 3'b001;
-7'b10_000_00 : ALUControl = 3'b000;
-7'b10_000_01 : ALUControl = 3'b000;
-7'b10_000_10 : ALUControl = 3'b000;
-7'b10_000_11 : ALUControl = 3'b001;
-7'b10_010_?? : ALUControl = 3'b101;
-7'b10_110_?? : ALUControl = 3'b011;
-7'b10_111_?? : ALUControl = 3'b010;
+7'b00_???_?? : ALUControl = 3'b000;  // add
+7'b01_???_?? : ALUControl = 3'b001;  // subtract
+7'b10_000_00 : ALUControl = 3'b000;  // add
+7'b10_000_01 : ALUControl = 3'b000;  // add
+7'b10_000_10 : ALUControl = 3'b000;  // add
+7'b10_000_11 : ALUControl = 3'b001;  // subtract
+7'b10_010_?? : ALUControl = 3'b101;  // set less than
+7'b10_110_?? : ALUControl = 3'b011;  // or
+7'b10_111_?? : ALUControl = 3'b010;  // and
 default      : ALUControl = 3'b000;
 endcase
 end

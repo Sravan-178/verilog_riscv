@@ -2,17 +2,20 @@ module controller #(parameter WIDTH=32)(
 input [WIDTH-1:0] Instr,
 input             Zero,
 
-output            PCSrc,
+output [1:0]      PCSrc,
+output            PCadderSrc,
 output            RegWrite,
-output [1:0]      ImmSrc,
+output [2:0]      ImmSrc,
 output            ALUSrc,
 output            MemWrite,
-output            ResultSrc,
+output  [1:0]     ResultSrc,
 output  [2:0]     ALUControl
 );
 
 wire Branch;
 wire [1:0] ALUOp;
+wire Jump;
+wire Jalr;
 
 //Main decoder
 main_decoder #(.WIDTH(32)) u_main_decoder(
@@ -22,8 +25,11 @@ main_decoder #(.WIDTH(32)) u_main_decoder(
 .ALUSrc(ALUSrc),
 .MemWrite(MemWrite),
 .ResultSrc(ResultSrc),
+.PCadderSrc(PCadderSrc),
 .Branch(Branch),
-.ALUOp(ALUOp)
+.ALUOp(ALUOp),
+.Jump(Jump),
+.Jalr(Jalr)
 );
 
 //ALU decoder
@@ -35,7 +41,9 @@ ALU_decoder #(.WIDTH(32)) u_ALU_decoder(
 .ALUControl(ALUControl)
 );
 
-assign PCSrc = Zero & Branch;
+assign PCSrc[0] = Zero & Branch | Jump;
+assign PCSrc[1] = Jalr;
+
 endmodule
 
 

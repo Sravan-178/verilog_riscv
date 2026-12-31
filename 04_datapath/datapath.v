@@ -1,12 +1,13 @@
 module data_path #(parameter WIDTH=32)(
 
 input       clk,
-input       PCSrc,
-input       ResultSrc,
+input [1:0] PCSrc,
+input [1:0] ResultSrc,
+input       PCadderSrc,
 input       MemWrite,
 input [2:0] ALUControl,
 input       ALUSrc,
-input [1:0] ImmSrc,
+input [2:0] ImmSrc,
 input       RegWrite,
 output      Zero,
 output [WIDTH-1:0] Instr     
@@ -23,11 +24,14 @@ wire [WIDTH-1:0] ALUResult;
 wire [WIDTH-1:0] ReadData;
 wire [WIDTH-1:0] PCTarget;
 wire [WIDTH-1:0] Result;
+wire [WIDTH-1:0] PCadder_out;
 
 //Mux before PC
-mux2to1 #(.WIDTH(32)) u_muxbefPC(
+mux4to1 #(.WIDTH(32)) u_muxbefPC(
 .d0(PCPlus4),
 .d1(PCTarget),
+.d2({ALUResult[31:1], 1'b0}),
+.d3(32'd0),
 .sel(PCSrc),
 .out(PCNext)
 );
@@ -86,7 +90,7 @@ alu #(.WIDTH(32)) u_alu(
 .A(SrcA),
 .B(SrcB),
 .F(ALUControl),
-.C_out(Zero),
+.Zero(Zero),
 .Y(ALUResult)
 );
 
@@ -108,10 +112,21 @@ data_mem #(.WIDTH(32)) u_data_mem(
 .RD(ReadData)
 );
 
+
+//Mux for PCadder PCPlus4 or PCTarget
+mux2to1 #(.WIDTH(32)) u_PCadder_mux2to1(
+.d0(PCPlus4),
+.d1(PCTarget),
+.sel(PCadderSrc),
+.out(PCadder_out)
+);
+
 //Mux after Data_mem
-mux2to1 #(.WIDTH(32)) u_mux_result(
+mux4to1 #(.WIDTH(32)) u_mux_result(
 .d0(ALUResult),
 .d1(ReadData),
+.d2(PCadder_out),
+.d3(ImmExt),
 .sel(ResultSrc),
 .out(Result)
 );
