@@ -1,5 +1,5 @@
 module riscv_single #(parameter WIDTH = 32)(
-input clk
+input clk,reset
 );
 
 wire [1:0]       PCSrc;	
@@ -18,6 +18,7 @@ wire [WIDTH-1:0] Instr;
 //datapath 
 data_path #(.WIDTH(32)) u_datapath(
 .clk(clk),
+.reset(reset),
 .PCSrc(PCSrc),
 .ResultSrc(ResultSrc),
 .PCadderSrc(PCadderSrc),
