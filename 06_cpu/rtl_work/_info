@@ -1,0 +1,584 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/sravan/verilog_riscv/06_cpu
+vadder
+Z1 !s110 1798824642
+!i10b 1
+!s100 JPR@B4=bZRn9zDkTZ?X[P3
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I[VFL^FYFKjf3>LmMUEBoV1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1798650954
+8../03_alu/adder.v
+F../03_alu/adder.v
+!i122 0
+L0 1 8
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1798824642.000000
+Z6 !s107 riscv_single.v|../05_controller/main_decoder.v|../05_controller/controller.v|../05_controller/ALU_decoder.v|../04_datapath/pc.v|../04_datapath/Instr_mem.v|../04_datapath/imm_extend.v|../04_datapath/datapath.v|../04_datapath/data_mem.v|../03_alu/alu.v|../03_alu/adder.v|../02_sequential/sr_latch.v|../02_sequential/reg_file.v|../02_sequential/reg32.v|../02_sequential/d_latch.v|../02_sequential/d_flipflop.v|../01_gates/xor_gate.v|../01_gates/or_gate.v|../01_gates/not_gate.v|../01_gates/nor_gate.v|../01_gates/nand_gate.v|../01_gates/mux8to1.v|../01_gates/mux4to1.v|../01_gates/mux2to1.v|../01_gates/and_gate.v|
+Z7 !s90 ../01_gates/and_gate.v|../01_gates/mux2to1.v|../01_gates/mux4to1.v|../01_gates/mux8to1.v|../01_gates/nand_gate.v|../01_gates/nor_gate.v|../01_gates/not_gate.v|../01_gates/or_gate.v|../01_gates/xor_gate.v|../02_sequential/d_flipflop.v|../02_sequential/d_latch.v|../02_sequential/reg32.v|../02_sequential/reg_file.v|../02_sequential/sr_latch.v|../03_alu/adder.v|../03_alu/alu.v|../04_datapath/data_mem.v|../04_datapath/datapath.v|../04_datapath/imm_extend.v|../04_datapath/Instr_mem.v|../04_datapath/pc.v|../05_controller/ALU_decoder.v|../05_controller/controller.v|../05_controller/main_decoder.v|riscv_single.v|
+!i113 1
+Z8 tCvgOpt 0
+valu
+!s110 1798825604
+!i10b 1
+!s100 RFk6]f:=I[6[:>L^9^SX52
+R2
+IdS:`6`6LcHAQgT1Oz;QNz0
+R3
+R0
+w1798825552
+8../03_alu/alu.v
+F../03_alu/alu.v
+!i122 3
+L0 1 65
+R4
+r1
+!s85 0
+31
+!s108 1798825604.000000
+!s107 tb_riscv_single.v|../03_alu/alu.v|
+!s90 ../03_alu/alu.v|tb_riscv_single.v|
+!i113 1
+R8
+vALU_decoder
+R1
+!i10b 1
+!s100 XTPG]CoOHamKkl[6F:H881
+R2
+IED_kIBA^ljn2zZc>ZjB?N3
+R3
+R0
+w1798817813
+8../05_controller/ALU_decoder.v
+F../05_controller/ALU_decoder.v
+!i122 0
+L0 1 30
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+n@a@l@u_decoder
+vand_gate
+R1
+!i10b 1
+!s100 ?ghX1ZJIMSRPk;0MeTem43
+R2
+I[@cIJ@aYSO`<EH[Y?WS2]0
+R3
+R0
+w1798393152
+8../01_gates/and_gate.v
+F../01_gates/and_gate.v
+!i122 0
+Z9 L0 1 6
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vcontroller
+R1
+!i10b 1
+!s100 DzJGUXfBdDQUBWmI]g<[C3
+R2
+IaePZJHIWXcnFOLnH9U;Jk3
+R3
+R0
+w1798799235
+8../05_controller/controller.v
+F../05_controller/controller.v
+!i122 0
+L0 1 60
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vd_flipflop
+R1
+!i10b 1
+!s100 U8O8@DKWJ>zA9[Qnn1:J<0
+R2
+Iiee0QR7[L>fCbLl_XYWkP1
+R3
+R0
+w1798397440
+8../02_sequential/d_flipflop.v
+F../02_sequential/d_flipflop.v
+!i122 0
+L0 1 11
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vd_latch
+R1
+!i10b 1
+!s100 T;2DckMFXmdT`;Q>9gI8`3
+R2
+I>n?TSSJBdbWiWZU:9Z_`K0
+R3
+R0
+w1798396581
+8../02_sequential/d_latch.v
+F../02_sequential/d_latch.v
+!i122 0
+L0 1 31
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vdata_mem
+R1
+!i10b 1
+!s100 zoXXQUO3PVLO@KhefDo9H1
+R2
+IUlUQ9fecMYP_d=W10Ie4;3
+R3
+R0
+w1798823105
+8../04_datapath/data_mem.v
+F../04_datapath/data_mem.v
+!i122 0
+L0 1 58
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vdata_path
+R1
+!i10b 1
+!s100 MVJ_7OCn^z6SFdzE@=3=83
+R2
+IjiEo@7em8:A2k3WVJE_`E1
+R3
+R0
+w1798823883
+8../04_datapath/datapath.v
+F../04_datapath/datapath.v
+!i122 0
+L0 1 139
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vimm_extend
+R1
+!i10b 1
+!s100 ?BFaf82Qj7=?VfH@SKA0_2
+R2
+IGOm>6`T12^R;bVFB4aGDB3
+R3
+R0
+w1798744883
+8../04_datapath/imm_extend.v
+F../04_datapath/imm_extend.v
+!i122 0
+L0 1 16
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vInstr_mem
+R1
+!i10b 1
+!s100 X`F7]]]WHB^Uf;4YoYWn31
+R2
+IFKQ5K[F7Jn8oD9=`gQ;1P2
+R3
+R0
+w1798727774
+8../04_datapath/Instr_mem.v
+F../04_datapath/Instr_mem.v
+!i122 0
+L0 1 10
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+n@instr_mem
+vmain_decoder
+R1
+!i10b 1
+!s100 3XZ^;W]KF@eMM2S9ZHCe<0
+R2
+IL;EcBz@65dW]CLNzJ:fH>1
+R3
+R0
+w1798796625
+8../05_controller/main_decoder.v
+F../05_controller/main_decoder.v
+!i122 0
+L0 1 34
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vmux2to1
+R1
+!i10b 1
+!s100 ]EX^oUXSHN;J02Bi=JV`e3
+R2
+IB3noZ5MD30hDA8g^3gAJ51
+R3
+R0
+w1798649930
+8../01_gates/mux2to1.v
+F../01_gates/mux2to1.v
+!i122 0
+L0 32 8
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vmux4to1
+R1
+!i10b 1
+!s100 h<cY;9lV21d?BXaWbYdR50
+R2
+IhTGcSJaWzCGim@HbOg6Vg0
+R3
+R0
+w1798651539
+8../01_gates/mux4to1.v
+F../01_gates/mux4to1.v
+!i122 0
+L0 33 29
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vmux8to1
+R1
+!i10b 1
+!s100 mknWYeOZ:T0zlJLKf8ikF3
+R2
+IKG4^b=dC@BRcHcn_d42]^1
+R3
+R0
+w1798793476
+8../01_gates/mux8to1.v
+F../01_gates/mux8to1.v
+!i122 0
+L0 1 33
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vnand_gate
+R1
+!i10b 1
+!s100 77jz`:Y2SESCeGm=dP6T23
+R2
+IWgecgQ73Z5YF0jPI@Th_`2
+R3
+R0
+w1798391002
+8../01_gates/nand_gate.v
+F../01_gates/nand_gate.v
+!i122 0
+L0 1 7
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vnor_gate
+R1
+!i10b 1
+!s100 F_F3kE4W3KB@i@H6ghO[S3
+R2
+IRDeeDgn9hb?_0J>BVB65n3
+R3
+R0
+w1798391208
+8../01_gates/nor_gate.v
+F../01_gates/nor_gate.v
+!i122 0
+R9
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vnot_gate
+R1
+!i10b 1
+!s100 cF7DDJiSo:=i^:knB_Lhm3
+R2
+I7?Qj]M:JA:LZbQSZbLm==2
+R3
+R0
+w1798391684
+8../01_gates/not_gate.v
+F../01_gates/not_gate.v
+!i122 0
+R9
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vor_gate
+R1
+!i10b 1
+!s100 f0Fa???[CD7757lUfWEVQ0
+R2
+IM>::k:LaSi^cHBQWmPmc:1
+R3
+R0
+w1798393226
+8../01_gates/or_gate.v
+F../01_gates/or_gate.v
+!i122 0
+R9
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vpc
+R1
+!i10b 1
+!s100 G4z7le3`]6UL=0AOV3KKU1
+R2
+I:elC5];6X?P>@;<]meRNg3
+R3
+R0
+w1798660498
+8../04_datapath/pc.v
+F../04_datapath/pc.v
+!i122 0
+Z10 L0 1 12
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vreg32
+R1
+!i10b 1
+!s100 ?77_UoLd?=;0RR6Bh@X?82
+R2
+I[F:51nnV?jlbW:VoMA8d=0
+R3
+R0
+w1798397850
+8../02_sequential/reg32.v
+F../02_sequential/reg32.v
+!i122 0
+R10
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vreg_file
+R1
+!i10b 1
+!s100 i4g@Fkb4<V3IN=[Y?jP::1
+R2
+IffRo8aAQ`>DcWZ2HHEU5P2
+R3
+R0
+w1798718236
+8../02_sequential/reg_file.v
+F../02_sequential/reg_file.v
+!i122 0
+L0 1 19
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vriscv_single
+R1
+!i10b 1
+!s100 G2;HHQO^Qn1Bi3JDZG_db3
+R2
+In`j6;h[n4M5:VPK>Al<fO1
+R3
+R0
+w1798823872
+8riscv_single.v
+Friscv_single.v
+!i122 0
+L0 1 50
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vsr_latch
+R1
+!i10b 1
+!s100 VVGC:NUSK?VmW9FQRn]3M1
+R2
+IkhG=MSV41aUg784Si;kFj0
+R3
+R0
+w1798395772
+8../02_sequential/sr_latch.v
+F../02_sequential/sr_latch.v
+!i122 0
+L0 1 17
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vtb_riscv_single
+!s110 1798826773
+!i10b 1
+!s100 QJXWIP8Z=jLzQ<XbE80L>2
+R2
+I2dkHo:T4D2`4JhXcV;KL21
+R3
+R0
+w1798826765
+8tb_riscv_single.v
+Ftb_riscv_single.v
+!i122 7
+L0 3 64
+R4
+r1
+!s85 0
+31
+!s108 1798826773.000000
+!s107 tb_riscv_single.v|
+!s90 tb_riscv_single.v|
+!i113 1
+R8
+vxor_gate
+R1
+!i10b 1
+!s100 DWKo@ejo7dTb[mQE5Uj0o3
+R2
+I@4FIQ0MA=n3jONEILF[E]1
+R3
+R0
+w1798392019
+8../01_gates/xor_gate.v
+F../01_gates/xor_gate.v
+!i122 0
+R9
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
