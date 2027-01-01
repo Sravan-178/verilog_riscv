@@ -17,6 +17,8 @@ wire [WIDTH-1:0] sll_out;          // 4-100 A << B[4:0]
 wire [WIDTH-1:0] sltu_out;         // 5-101 {{(WIDTH-1){1'b0}}, (A < B)}
 wire [WIDTH-1:0] xor_out;          // 6-110 A^ B
 wire [WIDTH-1:0] sr_out;           // 7-111 F[3] ? ($signed(A) >>> B[4:0])
+wire [WIDTH-1:0] srl_out;
+wire [WIDTH-1:0] sra_out;
 
 // Getting BB output either B or B_bar from the F[3] 
 mux2to1 #(.WIDTH(32)) u_mux2to1(
@@ -30,7 +32,9 @@ assign AorBB= A | BB;
 assign sll_out = A << B[4:0];
 assign sltu_out = {31'b0, (A < B)};
 assign xor_out = A ^ B;
-assign sr_out = F[3]? ($signed(A) >>> B[4:0]) : (A >> B[4:0]);
+assign srl_out = A >> B[4:0];
+assign sra_out = $signed(A) >>> B[4:0];
+assign sr_out  = F[3] ? sra_out : srl_out; 
 
 adder #(.WIDTH(32)) u_adder(
 .A(A),
