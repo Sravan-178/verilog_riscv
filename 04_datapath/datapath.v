@@ -1,15 +1,16 @@
 module data_path #(parameter WIDTH=32)(
 
-input       clk,
+input       clk,reset,
 input [1:0] PCSrc,
 input [1:0] ResultSrc,
 input       PCadderSrc,
 input       MemWrite,
-input [2:0] ALUControl,
+input [3:0] ALUControl,
 input       ALUSrc,
 input [2:0] ImmSrc,
 input       RegWrite,
 output      Zero,
+output      LT,LTU,
 output [WIDTH-1:0] Instr     
 
 );
@@ -39,6 +40,7 @@ mux4to1 #(.WIDTH(32)) u_muxbefPC(
 //PC
 pc #(.WIDTH(32)) u_PC(
 .clk(clk),
+.reset(reset),
 .pc_next(PCNext),
 .pc(PC)
 );
@@ -91,6 +93,8 @@ alu #(.WIDTH(32)) u_alu(
 .B(SrcB),
 .F(ALUControl),
 .Zero(Zero),
+.LT(LT),
+.LTU(LTU),
 .Y(ALUResult)
 );
 
@@ -107,6 +111,7 @@ adder #(.WIDTH(32)) u_PCTarget_Adder(
 data_mem #(.WIDTH(32)) u_data_mem(
 .clk(clk),
 .we(MemWrite),
+.funct3(Instr[14:12]),
 .A(ALUResult),
 .WD(WriteData),
 .RD(ReadData)
